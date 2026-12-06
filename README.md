@@ -1,60 +1,29 @@
-# Andrew Su 🚀
+# Andrew Su
 
-**Senior Forward Deployed Engineer** at Jasper AI  
-Anaheim, CA (open to remote opportunities)  
+Anaheim, CA, open to remote work. [X](https://x.com/andrewjwsu) · [LinkedIn](https://www.linkedin.com/in/andrewsu93/)
 
-[🔗 LinkedIn](https://www.linkedin.com/in/andrewsu93/) — I respond promptly.
+## What I'm building with Grok
 
----
+I run a household, a few rentals, church operations and a couple of small businesses, and the coordination load was the real bottleneck. So I built a team of Grok Bots to handle it with me.
 
-### My Journey  
-No formal CS degree — no bootcamp, no early coding projects.  
+A chief-of-staff bot takes my requests and routes each one to the specialist that owns it: inbox, bookkeeping, cash-flow planning, archive search and research, bill pay, invoicing, church work, and a Discord bot that tracks my prop-firm accounts.
 
-Instead, I built **10+ years** in high-tech go-to-market: sales engineering, customer success, and beyond. I sat with executives, marketers, and ops teams to uncover real pain points and align tech solutions with business goals.  
+The design principle is simple: the bots supply judgment, and code enforces the rules. Nothing goes out under my name until I approve the draft. Small Python checks cover the rest. A page can't publish until it passes a quality check, one bot can't act for another without a logged approval, every draft is logged so nothing is sent twice, and a recurring check flags bank feeds that have stopped syncing.
 
-Along the way, technical curiosity took over. I self-taught modern tools to deliver faster — it's always been in my DNA: **instinctively spotting cross-functional inefficiencies** and **rapidly building targeted automations** that turn ideas into measurable impact.  
+The bots run on Grok Bot, and I write their skills and checks with Grok Build.
 
-Today at **Jasper AI**, I help enterprise marketing teams deploy generative AI to transform workflows and drive real results.  
+## Background
 
----
+I came to engineering through go-to-market, not a CS degree. I spent over a decade in sales engineering and customer success, working with executives and ops teams to find the real problem and match the right tool to it. I taught myself to build along the way, and now I work as a forward deployed engineer on enterprise accounts, helping large teams put AI into their day-to-day work.
 
-### Key Impact Examples 📈
-- ⚡ Contributed to enterprise POCs and custom automations delivering **50%+ reduction** in content creation and review time (aligned with Forrester TEI benchmarks of up to 2/3 faster production)  
-- ⚡ Designed workflows accelerating campaign launches — reducing blog/content timelines **from weeks to days** in multiple cases  
-- ⚡ Supported deployments unlocking **significant efficiency gains**, including **$2M+ annual time savings potential** and **342% ROI** over three years for composite organizations  
+## Tools
 
-*(All details anonymized/high-level. Happy to discuss specifics in interviews or conversations.)*
+- Building: Grok Build, Cursor, Codex, Claude Code
+- Running agents: Grok Bot, with Python checks and a shared approval log
+- Models: Grok, Claude, GPT, Gemini
 
----
+Client work stays in private repos. I'm glad to walk through a demo or an architecture overview.
 
-### CliftonStrengths Insights 💡
-From my 2019 Gallup CliftonStrengths 34 assessment — top five still spot-on:  
+## Open to
 
-- **#1 Restorative** 🛠️ — Adept at identifying issues and implementing effective solutions; problem-solving energizes me.  
-- **#2 Strategic** 🧭 — Quickly spot relevant patterns others miss, sort through complexity to find the best route, generate multiple alternative paths, and select the most effective one. Systematic thinking — accumulating info, reflecting, shaping optimal plans — lets me see solutions early and steer projects strategically.  
-- **#3 Achiever** 🏆 — Driven by productivity and the satisfaction of completing high-impact work.  
-- **#4 Responsibility** 🤝 — Committed to follow-through; colleagues rely on my dependability.  
-- **#5 Ideation** 🌟 — Generate creative connections and innovative approaches.  
-
-I lead with **Executing** themes (making things happen) complemented by strong **Strategic Thinking**. This combo fuels systematic problem-solving + forward-looking pattern recognition — perfect for thriving in cross-functional chaos across sales, product, engineering, and customers.
-
----
-
-### Technical Toolkit 🛠️
-Though not classically trained in software engineering, I'm highly proficient with the tools I use daily:  
-
-- **Generative AI & LLMs** 🤖 Jasper, Claude, Grok, Gemini, GPT models + advanced prompt engineering  
-- **Automation & orchestration** 🔄 n8n, plus Make/Zapier  
-- **Rapid prototyping platforms** ⚡ Cursor, Replit, Lovable, Bolt.new, etc.  
-
-These enable fast prototyping, complex workflow automation, and enterprise-ready solutions.  
-
-*(Client projects, custom automations, and POCs live in private repos for confidentiality. Always happy to share relevant samples, architecture overviews, or live demos in discussions.)*
-
----
-
-Interests are in **Enterprise AI**, **Solutions Engineering**, **Technical Go-to-Market**, or roles focused on strategic delivery.  
-
-Thanks for stopping by.  
-
-— Andrew ✨
+Enterprise AI, solutions engineering, technical go-to-market, and roles focused on putting agents into production.
