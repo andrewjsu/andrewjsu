@@ -4,7 +4,7 @@ Anaheim, CA, open to remote work. [X](https://x.com/andrewjwsu) · [LinkedIn](ht
 
 ## What I'm building with Grok
 
-I run a household, a few rentals, church operations and a couple of small businesses, and the coordination load was the real bottleneck. So I built a team of Grok Bots to handle it with me.
+I run a household, a portfolio of 20+ rental units across Michigan, Ohio and Indiana with four property managers, operations for my church, and a couple of small businesses. The coordination load was the real bottleneck, so I built a team of Grok Bots to carry it with me.
 
 A chief-of-staff bot takes my requests and routes each one to the specialist that owns it: inbox, bookkeeping, cash-flow planning, archive search and research, bill pay, invoicing, church work, and a Discord bot that tracks my prop-firm accounts.
 
