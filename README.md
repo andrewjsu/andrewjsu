@@ -1,56 +1,29 @@
-# Andrew Su
+# Hey, I'm Andrew
 
-Anaheim, CA. Open to remote work.
+I'm in Anaheim and open to remote work. Find me on X at [@andrewjwsu](https://x.com/andrewjwsu) or on [LinkedIn](https://www.linkedin.com/in/andrewsu93/).
 
-- X: [andrewjwsu](https://x.com/andrewjwsu)
-- GitHub: [andrewjsu](https://github.com/andrewjsu)
-- LinkedIn: [andrewsu93](https://www.linkedin.com/in/andrewsu93/)
+## What I'm building
 
-## Building with Grok
+Honestly, I got tired of being the bottleneck in my own life. Between a household, a few rentals, church operations and a couple of small businesses, there were too many inboxes and loose ends. So I built a small team of Grok Bots to carry it with me.
 
-I build with Grok. Grok Bots handle work across my household, rentals, church operations, and small businesses.
+One bot acts like a chief of staff. I talk to it, and it hands the work to whichever specialist owns it: my inbox, bookkeeping, cash flow, digging through old files, bills, invoicing, church work, or the Discord bot that keeps my prop-firm accounts straight.
 
-A chief-of-staff bot routes asks to specialist bots: inbox and EA, bookkeeping, cash-flow planning, archive search and research, bill pay, invoicing, prop-firm account tracking, and church work.
+The rule I care about most is that the bots bring judgment and code enforces it. Nothing goes out under my name until I approve the draft. Small Python checks catch the rest: a page can't publish until it passes a quality check, one bot can't act for another without a logged approval, drafts are logged so nothing gets sent twice, and a regular check flags bank feeds that quietly stopped syncing.
 
-Every outgoing email goes through a draft I approve.
+I run the bots on Grok Bot and write their skills and checks with Grok Build.
 
-Small Python gates check the bots' work:
+## How I got here
 
-- A Page quality check runs before publishing.
-- An approval ledger check runs before one bot acts for another.
-- A draft log records outgoing drafts so nothing is sent twice.
-- A connection check flags stale bank feeds.
+No CS degree, no bootcamp. I spent more than ten years in go-to-market work, mostly sales engineering and customer success, sitting with executives and ops teams to find the real pain and match a tool to it. Eventually I taught myself the tools and started building. These days I'm a senior forward deployed engineer, helping teams put generative AI to work in their actual workflows.
 
-Prop Farm is a Grok Bot and a Discord poller. It records admin facts, open payouts, and items waiting on me. Fact-check and send gates have to pass before anything is posted.
+I like fixing what's broken, picking a lane out of the noise, and finishing what I start.
 
-I use Grok Bot to run these bots, and Grok Build to write the skills and gates.
+## What I use
 
-## Background
+Claude, Grok, Gemini and GPT for models. n8n, Make and Zapier for automation. Cursor, Replit, Lovable and Bolt.new when I want a prototype fast.
 
-I have no formal CS degree, no bootcamp, and no early coding projects. I spent more than ten years in high-tech go-to-market work, in sales engineering and customer success. I sat with executives, marketers, and ops teams to find the pain and match a tool to it.
+Most client work lives in private repos, but I'm happy to walk through a demo or an architecture.
 
-I taught myself the tools and started building. I work as a senior forward deployed engineer and help teams deploy generative AI in their workflows.
+## What I'm open to
 
-## Strengths
-
-From my 2019 CliftonStrengths assessment, strongest first:
-
-- Restorative: I find what is broken and fix it.
-- Strategic: I sort through the noise, see a few real paths, and pick one.
-- Achiever: I keep going until the work is done.
-- Responsibility: I follow through.
-- Ideation: I make connections that are not obvious.
-
-Executing comes first for me. Strategic thinking is close behind.
-
-## Tools
-
-- Models: Claude, Grok, Gemini, and GPT.
-- Automation: n8n, Make, and Zapier.
-- Prototyping: Cursor, Replit, Lovable, and Bolt.new.
-
-Client projects and proofs of concept stay in private repos. I can share a sample, an architecture overview, or a demo in conversation.
-
-## Open to
-
-Enterprise AI, solutions engineering, technical go-to-market, and roles focused on strategic delivery.
+Enterprise AI, solutions engineering, technical go-to-market, and roles focused on getting AI delivered for real. If that's you, say hi.
