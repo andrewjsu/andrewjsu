@@ -8,6 +8,8 @@ I run a household, a portfolio of 20+ rental units across Michigan, Ohio and Ind
 
 A chief-of-staff bot takes my requests and routes each one to the specialist that owns it: inbox, bookkeeping, cash-flow planning, archive search and research, bill pay, invoicing, church work, and a Discord bot that tracks my prop-firm accounts.
 
+Day to day, they triage my inbox, keep my books and cash-flow plan current, line up bills and invoices for my approval, track the rentals and church work, and find any document I need, so my time goes to decisions instead of follow-up.
+
 The design principle is simple: the bots supply judgment, and code enforces the rules. Nothing goes out under my name until I approve the draft. Small Python checks cover the rest. A page can't publish until it passes a quality check, one bot can't act for another without a logged approval, every draft is logged so nothing is sent twice, and a recurring check flags bank feeds that have stopped syncing.
 
 The bots run on Grok Bot, and I write their skills and checks with Grok Build.
@@ -36,4 +38,4 @@ Client work stays in private repos. I'm glad to walk through a demo or an archit
 
 ## Open to
 
-Enterprise AI, solutions engineering, technical go-to-market, and roles focused on putting agents into production.
+Enterprise AI, solutions engineering, technical go-to-market, roles focused on putting agents into production, and fractional CTO or advisory work with owner-led businesses.
