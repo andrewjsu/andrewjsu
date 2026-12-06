@@ -14,18 +14,16 @@ The bots run on Grok Bot, and I write their skills and checks with Grok Build.
 
 ## Background
 
-I came to engineering through go-to-market, not a CS degree. I spent more than ten years in sales engineering and customer success, working with executives and ops teams to find the real problem and match the right tool to it. I taught myself to build along the way, and today I work as a senior forward deployed engineer, helping teams put generative AI into their day-to-day workflows.
-
-I'm at my best fixing what's broken, finding a clear path through ambiguity, and following through to done.
+I came to engineering through go-to-market, not a CS degree. I spent over a decade in sales engineering and customer success, working with executives and ops teams to find the real problem and match the right tool to it. I taught myself to build along the way, and now I work as a forward deployed engineer on enterprise accounts, helping large teams put AI into their day-to-day work.
 
 ## Tools
 
-- Models: Claude, Grok, Gemini, GPT
-- Automation: n8n, Make, Zapier
-- Prototyping: Cursor, Replit, Lovable, Bolt.new
+- Building: Grok Build, Cursor, Codex, Claude Code
+- Running agents: Grok Bot, with Python checks and a shared approval log
+- Models: Grok, Claude, GPT, Gemini
 
 Client work stays in private repos. I'm glad to walk through a demo or an architecture overview.
 
 ## Open to
 
-Enterprise AI, solutions engineering, technical go-to-market, and roles focused on delivering AI that works in practice.
+Enterprise AI, solutions engineering, technical go-to-market, and roles focused on putting agents into production.
